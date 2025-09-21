@@ -194,7 +194,7 @@ jobs:
             echo "❌ Missing BAIDU_COOKIE secret" >&2
             exit 1
           fi
-          BVER="v3.9.0"
+          BVER="v3.9.9"
           echo "⬇️ Installing BaiduPCS-Go ${BVER}…"
           curl -L -o /tmp/bpcs.zip "https://github.com/qjfoidnh/BaiduPCS-Go/releases/download/${BVER}/BaiduPCS-Go-${BVER}-linux-amd64.zip"
           unzip -o /tmp/bpcs.zip -d /tmp/bpcs
